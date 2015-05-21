@@ -18,5 +18,6 @@ Five modules compound JDAL:
 - **JDAL Vaadin**: JDAL Core and Spring Framework integration with Vaadin.
 - **JDAL Aop**: Spring AOP library  
 
+<br />
 
 ![](http://www.jdal.org/doc/images/jdal-intro-bloques.png)

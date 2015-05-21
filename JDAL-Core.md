@@ -10,7 +10,7 @@ The `Page` object contains the information for the page request (page number and
 
 So, the library is in charge of all the paging stuff, making the task of getting paged results on the server simple and intuitive: All you need to do is creating a Page object and make the request to the suitable `PageableDataSource` implementation. Moreover, the `Page` object itself implements the `Paginator` interface in order to navigate across the results pages.
 
-```` java
+```java
 Dao<Book> dao = new HibernateDao<Book>(Book.class);  // Should use DI
 Page<Book> page = new Page(pageSize);
 dao.getPage(page);

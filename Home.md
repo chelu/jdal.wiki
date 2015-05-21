@@ -12,11 +12,11 @@ JDAL lets increase noticeably development team produtivity for this kind of appl
 
 Five modules compound JDAL:
 
-- **JDAL Core**: database access library.
-- **JDAL Swing**: Swing components library.
-- **JDAL Web**: Adapter library for using DisplayTag and YUI Datatable with JDAL Core.
-- **JDAL Vaadin**: JDAL Core and Spring Framework integration with Vaadin.
-- **JDAL Aop**: Spring AOP library  
+- **[[JDAL Core]]**: database access library.
+- **[[JDAL Swing]]**: Swing components library.
+- **[[JDAL Web]]**: Adapter library for using DisplayTag and YUI Datatable with JDAL Core.
+- **[[JDAL Vaadin]]**: JDAL Core and Spring Framework integration with Vaadin.
+- **[[JDAL Aop]]**: Spring AOP library  
 
 <br />
 
